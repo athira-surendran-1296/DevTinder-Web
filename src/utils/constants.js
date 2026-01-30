@@ -1,0 +1,11 @@
+export const DEFAULT_PROFILE_PIC = "https://geographyandyou.com/images/user-profile.png";
+export const BASE_URL = "http://localhost:7777";
+export const SIGNUP = "/signup";
+export const LOGIN = "/login";
+export const LOGOUT = "/logout";
+export const PROFILE_VIEW = "/profile/view";
+export const FEED = "/user/feed";
+export const PROFILE_EDIT = "/profile/edit";
+export const CONNECTIONS = "/user/connections";
+export const REQUEST_REVIEW = "/request/review/";
+export const REQUEST_SEND = "/request/send/";
