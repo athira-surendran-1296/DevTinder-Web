@@ -9,3 +9,4 @@ export const PROFILE_EDIT = "/profile/edit";
 export const CONNECTIONS = "/user/connections";
 export const REQUEST_REVIEW = "/request/review/";
 export const REQUEST_SEND = "/request/send/";
+export const GET_CHAT = "/chat/";

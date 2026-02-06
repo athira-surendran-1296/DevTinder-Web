@@ -1,10 +1,17 @@
-export function getFormattedTime(date = new Date()) {
-  let hours = date.getHours();
-  let minutes = date.getMinutes();
-  const ampm = hours >= 12 ? "PM" : "AM";
+export const formatTime = (isoString) => {
+ const date = new Date(isoString);
 
-  hours = hours % 12 || 12; // convert 0 → 12
-  minutes = minutes.toString().padStart(2, "0");
+  const datePart = date.toLocaleDateString("en-GB", {
+    day: "2-digit",
+    month: "short",
+    year: "numeric",
+  });
 
-  return `${hours}:${minutes} ${ampm}`;
+  const timePart = date.toLocaleTimeString("en-US", {
+    hour: "numeric",
+    minute: "2-digit",
+    hour12: true,
+  });
+
+  return `${datePart} · ${timePart}`;
 }
